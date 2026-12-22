@@ -1,3 +1,4 @@
-# Volleyball Simulation
+# Data Analytics of Olympic Athletes
 
-A simulation of a volleyball match, built as a project for the [course name] course at Wrocław University of Technology.
+This project was created as personal project to practice my skills in Data Analytics.
+Project has database from 
